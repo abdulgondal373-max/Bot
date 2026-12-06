@@ -26,9 +26,9 @@ app.listen(port, "0.0.0.0", () => console.log(`Serveur Web sur le port ${port}`)
 
 // --- CONFIGURATION ---
 const MON_ID = "744871541715632138"; // Ton ID
-const ID_ROLE_ADMIN = "1559245372667330600"; // Le rôle de tes modérateurs
-const ID_SALON_CONFIG = "1567225219322745059"; // Salon du message auto
-const ID_SALON_LOG_TICKET = "1559242946648473691"; // 🔴 TON SALON DE LOGS TICKETS
+const ID_ROLE_ADMIN = "1579096979395575929"; // Le rôle de tes modérateurs
+const ID_SALON_CONFIG = "1571610973008302162"; // Salon du message auto
+const ID_SALON_LOG_TICKET = "1579096205617659984"; // 🔴 TON SALON DE LOGS TICKETS
 
 let blacklist = new Set();
 
